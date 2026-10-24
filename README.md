@@ -1,5 +1,7 @@
 # Drone piloting
 
+![Three drones in formation above Nidaros Cathedral and central Trondheim](assets/other/readmeImage.png)
+
 A program for simulating the flight of drones. 
 Currently in development and only a simple MVP for now.
 This is a more of a test of concept for the bigger project [Rocket sim](https://github.com/Lokestrom/rocketSim-code), with a focus on drones.
@@ -27,7 +29,7 @@ build/src/<config>/app # Debug or Release
 
 ## Using
 Control using W, A, S, D, left shift, and space, and ESC for menu, TAB for overlay, F for freecam, T for orbit cam. <br>
-Drones and maps stored in assets, there is 2 drones and one map there.
+Drones and maps stored in assets, there is 2 drones and one map there for now.
 The map and the test drone is loaded on startup but you can change the drone or map 
 by clicking on view in the overlay or menu and opening the drone or map selection windows.
 
@@ -43,7 +45,6 @@ Current plans for what i want to implement
 
 ### Rendering:
 * Dynamic lighting
-* Seperate it out into a rendering engine
 
 ### Other:
 * FreeCAD live link and editor

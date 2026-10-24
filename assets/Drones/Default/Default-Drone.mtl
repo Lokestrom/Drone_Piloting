@@ -1,0 +1,83 @@
+# Arctic / Safety Orange: original high-visibility finish for the Default drone.
+# Default skin used in the repository README photo. Map paths are OBJ-root relative.
+# Native simulator appearance is defined by Kd and map_Kd; Pr/Pm aid other viewers.
+
+newmtl Carbon_Frame
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.43
+Pm 0.00
+d 1
+illum 2
+map_Kd materials/arctic_frame.png
+
+newmtl Carbon_Propellers
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.43
+Pm 0.00
+d 1
+illum 2
+map_Kd materials/arctic_propeller.png
+
+newmtl Ceramic_Hub
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.43
+Pm 0.00
+d 1
+illum 2
+map_Kd materials/arctic_hub.png
+
+newmtl Brushed_Titanium
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.35
+Pm 0.75
+d 1
+illum 2
+map_Kd materials/arctic_titanium.png
+
+newmtl Copper_Anodized
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.43
+Pm 0.25
+d 1
+illum 2
+map_Kd materials/arctic_accent.png
+
+newmtl Satin_Graphite
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.43
+Pm 0.00
+d 1
+illum 2
+map_Kd materials/arctic_graphite.png
+
+newmtl Steel_Fasteners
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.35
+Pm 0.75
+d 1
+illum 2
+map_Kd materials/steel.png
+
+newmtl Rubber_Feet
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+Ns 20
+Pr 0.72
+Pm 0.00
+d 1
+illum 2
+map_Kd materials/rubber.png
