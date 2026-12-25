@@ -311,7 +311,7 @@ bool Drone::_load(const std::filesystem::path& folderPath) {
 			vk::CommandPoolCreateFlagBits::eTransient);
 	objectID = renderer::GameObjectContainer::Add(renderer::GameObject{
 		renderer::ModelCache::loadModel(
-			renderer::Model3D::loadFile(folderPath / jsonData["model"], *commandPool),
+			folderPath / jsonData["model"],
 			*commandPool),
 		glm::vec3(0, 0, 0),
 		glm::quat(1, 0, 0, 0),
